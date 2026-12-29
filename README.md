@@ -1,6 +1,6 @@
 <!-- ═══════════ HEADER ═══════════ -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,35:00D9FF,70:B026FF,100:FF2E9A&height=210&section=header&text=Harshith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=I%20learn%20by%20shipping%20the%20thing&descSize=18&descAlignY=60" width="100%" alt="Harshith Kumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E27,30:1E1B6B,65:7B1FA2,100:FF2E9A&height=210&section=header&text=Harshith%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=I%20learn%20by%20shipping%20the%20thing&descSize=18&descAlignY=60" width="100%" alt="Harshith Kumar" />
 
 <a href="https://my-portifolio-six-tau.vercel.app">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=620&height=48&lines=Full+Stack+Developer+%7C+AI+%26+Data+Science;Ex-Vice+Chair+%40+CSI+SBC%2C+VNR+VJIET;Blockchain+%26+Web3+Explorer;Building+apps+that+solve+real-world+problems" alt="Typing SVG" />
@@ -22,7 +22,7 @@
 </p>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:00D9FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ ABOUT ═══════════ -->
 ## 🧑‍💻 About Me
@@ -30,7 +30,7 @@
 I'm a Computer Science student specialising in **Data Science**. I build intelligent applications, explore AI, and ship software that solves real-world problems.
 Lost parcels, trips that take twenty browser tabs to plan, potholes nobody follows up on: my projects start with a problem I can point at. Then I work out which parts need a model and which parts need plain, dependable code.
 
-| | |
+| Focus | Details |
 |:--|:--|
 | 🎓 **B.Tech CSE (Honors), Data Science** | VNR VJIET · 2024 – 2028 · CGPA **9.1** |
 | 📘 **B.S. Data Science & Applications** | IIT Madras (Online) · Diploma level · CGPA **8.2** |
@@ -49,7 +49,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:FF2E9A,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ TECH ═══════════ -->
 ## 🛠️ Tech Arsenal
@@ -119,7 +119,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <img src="./assets/icons/leaflet.svg" width="56" alt="leaflet" title="leaflet" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:B026FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ PROJECTS ═══════════ -->
 ## 🚀 Selected Work
@@ -266,7 +266,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <a href="https://my-portifolio-six-tau.vercel.app/projects"><img src="https://img.shields.io/badge/See_all_8_projects-by_type_and_technology-00D9FF?style=for-the-badge&labelColor=0A0E27" alt="All projects" /></a>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:00D9FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ LEADERSHIP ═══════════ -->
 ## 🤝 Leadership & Activities
@@ -278,7 +278,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 | **Point of contact** | RE:VERSE (CSI) | Mystery event with 100+ teams. |
 | **Design Team Member** | VJ DataQuesters | Design for the college's Data Science community. |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:FF2E9A,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ ACHIEVEMENTS ═══════════ -->
 ## 🏆 Hackathons & Contests
@@ -291,7 +291,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:B026FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ PUBLICATIONS ═══════════ -->
 ## 📜 Publications
@@ -301,7 +301,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 | 1 | **Optimizing Water Quality Monitoring Using PCA** — Hyderabad's Water System | *Recent Patents in Engineering* (Bentham Science) — Q3, Scopus | ✅ 2025 |
 | 2 | **Blockchain for Transparent Agri-Food Supply Chains** — Ch. 7 in *Blockchain Beyond Cryptocurrency* | Book chapter (pp. 1–44) | 🔄 2026 |
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:00D9FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ EDUCATION ═══════════ -->
 ## 🎓 Education
@@ -324,7 +324,7 @@ Studied alongside the B.Tech. Currently at the Diploma level.
 CBSE, Intermediate and Matriculation.
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:FF2E9A,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ GITHUB STATS ═══════════ -->
 ## 📊 GitHub Analytics
@@ -358,7 +358,7 @@ CBSE, Intermediate and Matriculation.
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/harshith-kumar4452/harshith-kumar4452/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E27,50:B026FF,100:0A0E27&height=3" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:B026FF,100:FF2E9A&height=3" alt="" />
 
 <!-- ═══════════ CONTACT / FOOTER ═══════════ -->
 <div align="center">

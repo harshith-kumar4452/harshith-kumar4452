@@ -9,7 +9,7 @@
 </p>
 </div>
 
-## About Me
+## <img src="./assets/section/about.svg" width="26" height="26" alt="" align="absmiddle"> About Me
 
 **Hey, I’m Harshith Kumar.** I’m a Computer Science student specialising in Data Science. I build intelligent applications, explore AI, and develop software products that solve real-world problems.
 
@@ -33,7 +33,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 
 </details>
 
-## Tech Stack
+## <img src="./assets/section/stack.svg" width="26" height="26" alt="" align="absmiddle"> Tech Stack
 
 <h4 align="center">Programming Languages</h4>
 <p align="center">
@@ -92,7 +92,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>Solidity</sub></p>
 
-## Featured Projects
+## <img src="./assets/section/projects.svg" width="26" height="26" alt="" align="absmiddle"> Featured Projects
 
 <sub>Tap a project to expand it. Full list and case studies are on the <a href="https://my-portifolio-six-tau.vercel.app/projects">portfolio</a>.</sub>
 
@@ -182,7 +182,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <a href="https://my-portifolio-six-tau.vercel.app/projects"><img src="./assets/ui/b-allprojects.svg" height="44" alt="See all 8 projects" /></a>
 </div>
 
-## Achievements
+## <img src="./assets/section/achievements.svg" width="26" height="26" alt="" align="absmiddle"> Achievements
 
 <p align="center">
 <img src="./assets/ui/c-synthvision.svg" width="32%" alt="" />
@@ -194,21 +194,21 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 - **1st Runner-up**, National-Level VJ Hackathon: Smart Innovations, VNR VJIET, October 2025
 - **2nd Place**, SynthVision Hackathon (AI Week), VNR VJIET, February 2026
 
-## Leadership & Activities
+## <img src="./assets/section/leadership.svg" width="26" height="26" alt="" align="absmiddle"> Leadership & Activities
 
 - **Ex-Vice Chair**, CSI SBC, VNR VJIET. Leadership, event coordination and technical community engagement.
 - **Design Team Member**, VJ DataQuesters. Design for the college’s Data Science community.
 - **Organiser**, Navigator. Helped organise the orientation event for juniors (300+ students).
 - **Point of contact**, RE:VERSE (CSI). Mystery event with 100+ teams.
 
-## Publications
+## <img src="./assets/section/publications.svg" width="26" height="26" alt="" align="absmiddle"> Publications
 
 | # | Title | Publisher | Status |
 |:-:|-------|-----------|--------|
 | 1 | **Optimizing Water Quality Monitoring Using PCA** — Hyderabad's Water System | *Recent Patents in Engineering* (Bentham Science), Q3 Scopus | Published, 2025 |
 | 2 | **Blockchain for Transparent Agri-Food Supply Chains** — Ch. 7 in *Blockchain Beyond Cryptocurrency* | Book chapter (pp. 1–44) | In progress, 2026 |
 
-## Education
+## <img src="./assets/section/education.svg" width="26" height="26" alt="" align="absmiddle"> Education
 
 <details>
 <summary><b>VNR VJIET</b> — B.Tech CSE (Honors), Data Science · CGPA 9.1</summary>
@@ -228,7 +228,7 @@ Studied alongside the B.Tech. Currently at the Diploma level.
 CBSE, Intermediate and Matriculation.
 </details>
 
-## GitHub Statistics
+## <img src="./assets/section/stats.svg" width="26" height="26" alt="" align="absmiddle"> GitHub Statistics
 
 <div align="center">
 
@@ -251,7 +251,7 @@ CBSE, Intermediate and Matriculation.
 
 </div>
 
-## Contributions
+## <img src="./assets/section/contributions.svg" width="26" height="26" alt="" align="absmiddle"> Contributions
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshith-kumar4452/harshith-kumar4452/output/github-snake-dark.svg" />
@@ -259,7 +259,7 @@ CBSE, Intermediate and Matriculation.
 <img alt="Contribution graph animation: a snake eating the contribution squares" src="https://raw.githubusercontent.com/harshith-kumar4452/harshith-kumar4452/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-## Connect With Me
+## <img src="./assets/section/connect.svg" width="26" height="26" alt="" align="absmiddle"> Connect With Me
 
 <div align="center">
 <a href="mailto:harshithkumar4452@gmail.com"><img src="./assets/ui/b-mail.svg" height="44" alt="Email harshithkumar4452@gmail.com" /></a>

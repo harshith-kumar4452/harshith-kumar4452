@@ -17,14 +17,14 @@ Lost parcels, trips that take twenty browser tabs to plan, potholes nobody follo
 
 I’m studying for a **B.Tech at VNR VJIET** and a **B.S. in Data Science with IIT Madras** at the same time, and I build alongside both.
 
-- 🏛️ **Ex-Vice Chair**, CSI SBC, VNR VJIET
-- 📍 Based in **Hyderabad, India**
-- 🔭 Building across **Web2, AI and Web3**
-- 💬 Ask me about **Next.js, Solidity/Polygon, ML and Data Science**
-- 🤝 Open to collaborating on **Web, AI and Blockchain**
+- **Ex-Vice Chair**, CSI SBC, VNR VJIET
+- Based in **Hyderabad, India**
+- Building across **Web2, AI and Web3**
+- Ask me about **Next.js, Solidity/Polygon, ML and Data Science**
+- Open to collaborating on **Web, AI and Blockchain**
 
 <details>
-<summary><b>🎮 Try my portfolio’s extras</b> (click to open)</summary>
+<summary><b>Try my portfolio’s extras</b> (click to open)</summary>
 <br/>
 
 The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith**, an assistant you can ask questions.
@@ -35,7 +35,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 
 ## Tech Stack
 
-<h4 align="center">💻 Programming Languages</h4>
+<h4 align="center">Programming Languages</h4>
 <p align="center">
 <img src="./assets/icons/python.svg" width="56" height="56" alt="Python" title="Python" />
 <img src="./assets/icons/javascript.svg" width="56" height="56" alt="JavaScript" title="JavaScript" />
@@ -44,7 +44,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>Python · JavaScript · TypeScript · Java</sub></p>
 
-<h4 align="center">🎨 Frontend Development</h4>
+<h4 align="center">Frontend Development</h4>
 <p align="center">
 <img src="./assets/icons/react.svg" width="56" height="56" alt="React" title="React" />
 <img src="./assets/icons/nextjs.svg" width="56" height="56" alt="Next.js" title="Next.js" />
@@ -52,7 +52,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>React · Next.js · Tailwind CSS</sub></p>
 
-<h4 align="center">⚙️ Backend Development</h4>
+<h4 align="center">Backend Development</h4>
 <p align="center">
 <img src="./assets/icons/nodejs.svg" width="56" height="56" alt="Node.js" title="Node.js" />
 <img src="./assets/icons/express.svg" width="56" height="56" alt="Express" title="Express" />
@@ -60,7 +60,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>Node.js · Express · FastAPI</sub></p>
 
-<h4 align="center">🤖 AI & Machine Learning</h4>
+<h4 align="center">AI & Machine Learning</h4>
 <p align="center">
 <img src="./assets/icons/scikitlearn.svg" width="56" height="56" alt="Scikit-learn" title="Scikit-learn" />
 <img src="./assets/icons/pandas.svg" width="56" height="56" alt="Pandas" title="Pandas" />
@@ -69,7 +69,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>Scikit-learn · Pandas · PyTorch · LangChain</sub></p>
 
-<h4 align="center">🗄️ Databases</h4>
+<h4 align="center">Databases</h4>
 <p align="center">
 <img src="./assets/icons/postgresql.svg" width="56" height="56" alt="PostgreSQL" title="PostgreSQL" />
 <img src="./assets/icons/mongodb.svg" width="56" height="56" alt="MongoDB" title="MongoDB" />
@@ -78,7 +78,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>PostgreSQL · MongoDB · Firebase · Supabase</sub></p>
 
-<h4 align="center">☁️ Cloud & Development Tools</h4>
+<h4 align="center">Cloud & Development Tools</h4>
 <p align="center">
 <img src="./assets/icons/vercel.svg" width="56" height="56" alt="Vercel" title="Vercel" />
 <img src="./assets/icons/git.svg" width="56" height="56" alt="Git" title="Git" />
@@ -86,7 +86,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </p>
 <p align="center"><sub>Vercel · Git · GitHub</sub></p>
 
-<h4 align="center">⛓️ Web3</h4>
+<h4 align="center">Web3</h4>
 <p align="center">
 <img src="./assets/icons/solidity.svg" width="56" height="56" alt="Solidity" title="Solidity" />
 </p>
@@ -97,7 +97,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <sub>Tap a project to expand it. Full list and case studies are on the <a href="https://my-portifolio-six-tau.vercel.app/projects">portfolio</a>.</sub>
 
 <details open>
-<summary><b>🚚 Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;—&nbsp; Finds misplaced shipments and sends them home on vehicles already heading that way.</summary>
+<summary><b>Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;—&nbsp; Finds misplaced shipments and sends them home on vehicles already heading that way.</summary>
 <br/>
 <p><b>Stack:</b> Python, FastAPI, scikit-learn, pandas, PostgreSQL, SQLite, Firebase, Leaflet</p>
 <p>
@@ -107,7 +107,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🧭 Wanderly</b> &nbsp;·&nbsp; <i>Travel · AI</i> &nbsp;—&nbsp; Explore India’s 28 states and 8 Union Territories, then turn one into a day-by-day plan.</summary>
+<summary><b>Wanderly</b> &nbsp;·&nbsp; <i>Travel · AI</i> &nbsp;—&nbsp; Explore India’s 28 states and 8 Union Territories, then turn one into a day-by-day plan.</summary>
 <br/>
 <p><b>Stack:</b> Next.js, React, TypeScript, Three.js, Supabase, Gemini, Tailwind CSS</p>
 <p>
@@ -117,7 +117,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🌾 AgriChain</b> &nbsp;·&nbsp; <i>Blockchain · Supply chain</i> &nbsp;—&nbsp; Follows a batch of produce from farmer to shelf. Its QR code opens the whole journey.</summary>
+<summary><b>AgriChain</b> &nbsp;·&nbsp; <i>Blockchain · Supply chain</i> &nbsp;—&nbsp; Follows a batch of produce from farmer to shelf. Its QR code opens the whole journey.</summary>
 <br/>
 <p><b>Stack:</b> Next.js, React, TypeScript, Firebase, Solidity, Tailwind CSS</p>
 <p>
@@ -127,7 +127,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🏙️ GenSathi</b> &nbsp;·&nbsp; <i>Civic tech</i> &nbsp;—&nbsp; Citizens report local problems with a photo and a pin. Administrators close them with proof.</summary>
+<summary><b>GenSathi</b> &nbsp;·&nbsp; <i>Civic tech</i> &nbsp;—&nbsp; Citizens report local problems with a photo and a pin. Administrators close them with proof.</summary>
 <br/>
 <p><b>Stack:</b> Next.js, React, TypeScript, Firebase, Leaflet, Tailwind CSS</p>
 <p>
@@ -138,7 +138,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🎯 Learning Hub</b> &nbsp;·&nbsp; <i>Education · AI</i> &nbsp;—&nbsp; Learning roadmaps, daily coding picks and an AI mock interviewer in one place.</summary>
+<summary><b>Learning Hub</b> &nbsp;·&nbsp; <i>Education · AI</i> &nbsp;—&nbsp; Learning roadmaps, daily coding picks and an AI mock interviewer in one place.</summary>
 <br/>
 <p><b>Stack:</b> React, Express, Node.js, JavaScript, MongoDB, Gemini</p>
 <p>
@@ -149,7 +149,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🧠 Knowledge Assistant</b> &nbsp;·&nbsp; <i>RAG</i> &nbsp;—&nbsp; Answers questions from a company’s own documents and returns the passages it retrieved.</summary>
+<summary><b>Knowledge Assistant</b> &nbsp;·&nbsp; <i>RAG</i> &nbsp;—&nbsp; Answers questions from a company’s own documents and returns the passages it retrieved.</summary>
 <br/>
 <p><b>Stack:</b> Python, LangChain, PyTorch</p>
 <p>
@@ -159,7 +159,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>📱 Campus Pocket</b> &nbsp;·&nbsp; <i>Mobile</i> &nbsp;—&nbsp; An academic portal app for parents and students.</summary>
+<summary><b>Campus Pocket</b> &nbsp;·&nbsp; <i>Mobile</i> &nbsp;—&nbsp; An academic portal app for parents and students.</summary>
 <br/>
 <p><b>Stack:</b> React, TypeScript, Supabase</p>
 <p>
@@ -169,7 +169,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>🚗 Campus Vehicle</b> &nbsp;·&nbsp; <i>Full stack</i> &nbsp;—&nbsp; Staff review vehicle applications from students and faculty.</summary>
+<summary><b>Campus Vehicle</b> &nbsp;·&nbsp; <i>Full stack</i> &nbsp;—&nbsp; Staff review vehicle applications from students and faculty.</summary>
 <br/>
 <p><b>Stack:</b> React, TypeScript, Supabase, Tailwind CSS</p>
 <p>
@@ -190,40 +190,40 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <img src="./assets/ui/c-vjhack.svg" width="32%" alt="" />
 </p>
 
-- 🥇 **1st Place**, Project Contest (Software), CONVERGENCE 2K25, VNR VJIET, November 2025
-- 🥈 **1st Runner-up**, National-Level VJ Hackathon: Smart Innovations, VNR VJIET, October 2025
-- 🥈 **2nd Place**, SynthVision Hackathon (AI Week), VNR VJIET, February 2026
+- **1st Place**, Project Contest (Software), CONVERGENCE 2K25, VNR VJIET, November 2025
+- **1st Runner-up**, National-Level VJ Hackathon: Smart Innovations, VNR VJIET, October 2025
+- **2nd Place**, SynthVision Hackathon (AI Week), VNR VJIET, February 2026
 
 ## Leadership & Activities
 
-- 🏅 **Ex-Vice Chair**, CSI SBC, VNR VJIET. Leadership, event coordination and technical community engagement.
-- 🎨 **Design Team Member**, VJ DataQuesters. Design for the college’s Data Science community.
-- 🧭 **Organiser**, Navigator. Helped organise the orientation event for juniors (300+ students).
-- 🕵️ **Point of contact**, RE:VERSE (CSI). Mystery event with 100+ teams.
+- **Ex-Vice Chair**, CSI SBC, VNR VJIET. Leadership, event coordination and technical community engagement.
+- **Design Team Member**, VJ DataQuesters. Design for the college’s Data Science community.
+- **Organiser**, Navigator. Helped organise the orientation event for juniors (300+ students).
+- **Point of contact**, RE:VERSE (CSI). Mystery event with 100+ teams.
 
 ## Publications
 
 | # | Title | Publisher | Status |
 |:-:|-------|-----------|--------|
-| 1 | **Optimizing Water Quality Monitoring Using PCA** — Hyderabad's Water System | *Recent Patents in Engineering* (Bentham Science), Q3 Scopus | ✅ 2025 |
-| 2 | **Blockchain for Transparent Agri-Food Supply Chains** — Ch. 7 in *Blockchain Beyond Cryptocurrency* | Book chapter (pp. 1–44) | 🔄 2026 |
+| 1 | **Optimizing Water Quality Monitoring Using PCA** — Hyderabad's Water System | *Recent Patents in Engineering* (Bentham Science), Q3 Scopus | Published, 2025 |
+| 2 | **Blockchain for Transparent Agri-Food Supply Chains** — Ch. 7 in *Blockchain Beyond Cryptocurrency* | Book chapter (pp. 1–44) | In progress, 2026 |
 
 ## Education
 
 <details>
-<summary><b>🏛️ VNR VJIET</b> — B.Tech CSE (Honors), Data Science · CGPA 9.1</summary>
+<summary><b>VNR VJIET</b> — B.Tech CSE (Honors), Data Science · CGPA 9.1</summary>
 
 2024 – 2028 · Hyderabad
 </details>
 
 <details>
-<summary><b>🏛️ IIT Madras (Online)</b> — B.S. Data Science & Applications · CGPA 8.2</summary>
+<summary><b>IIT Madras (Online)</b> — B.S. Data Science & Applications · CGPA 8.2</summary>
 
 Studied alongside the B.Tech. Currently at the Diploma level.
 </details>
 
 <details>
-<summary><b>📝 School</b> — Intermediate (CBSE) PCM 91.8% · Matriculation (CBSE) 95.6%</summary>
+<summary><b>School</b> — Intermediate (CBSE) PCM 91.8% · Matriculation (CBSE) 95.6%</summary>
 
 CBSE, Intermediate and Matriculation.
 </details>

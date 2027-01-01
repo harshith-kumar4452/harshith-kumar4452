@@ -97,11 +97,12 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <sub>Tap a project to expand it. Full list and case studies are on the <a href="https://my-portifolio-six-tau.vercel.app/projects">portfolio</a>.</sub>
 
 <details open>
-<summary><b>Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;|&nbsp; Adaptive reverse logistics and recovery optimization using graph memory, piggy routing and recovery scoring.</summary>
+<summary><b>Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;|&nbsp; Adaptive reverse logistics and recovery optimization using graph memory, piggy routing and recovery scoring. Live on Vercel with Supabase Auth; logistics demo uses sample data.</summary>
 <br/>
-<p><b>Stack:</b> Python, FastAPI, scikit-learn, pandas, PostgreSQL, SQLite, Firebase, Leaflet</p>
+<p><b>Stack:</b> Python, FastAPI, scikit-learn, pandas, PostgreSQL, SQLite, Supabase, Firebase, Leaflet</p>
 <p>
 <a href="https://maarg-umber.vercel.app/"><img src="./assets/ui/b-live.svg" height="44" alt="Live frontend" /></a>
+<a href="https://maarg-umber.vercel.app/login.html">Sign in / Create account</a>
 <a href="https://github.com/harshith-kumar4452/Maarg"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
 <a href="https://my-portifolio-six-tau.vercel.app/projects/maarg"><img src="./assets/ui/b-case.svg" height="44" alt="Case study" /></a>
 </p>

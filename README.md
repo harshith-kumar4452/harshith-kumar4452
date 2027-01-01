@@ -76,7 +76,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <img src="./assets/icons/firebase.svg" width="56" height="56" alt="Firebase" title="Firebase" />
 <img src="./assets/icons/supabase.svg" width="56" height="56" alt="Supabase" title="Supabase" />
 </p>
-<p align="center"><sub>PostgreSQL · MongoDB · Firebase · Supabase</sub></p>
+<p align="center"><sub>PostgreSQL · MongoDB · Firebase · Supabase · Redis · Cassandra · Elasticsearch</sub></p>
 
 <h4 align="center">Cloud & Development Tools</h4>
 <p align="center">
@@ -84,7 +84,7 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <img src="./assets/icons/git.svg" width="56" height="56" alt="Git" title="Git" />
 <img src="./assets/icons/github.svg" width="56" height="56" alt="GitHub" title="GitHub" />
 </p>
-<p align="center"><sub>Vercel · Git · GitHub</sub></p>
+<p align="center"><sub>Vercel · Git · GitHub · Docker</sub></p>
 
 <h4 align="center">Web3</h4>
 <p align="center">
@@ -97,10 +97,11 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 <sub>Tap a project to expand it. Full list and case studies are on the <a href="https://my-portifolio-six-tau.vercel.app/projects">portfolio</a>.</sub>
 
 <details open>
-<summary><b>Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;|&nbsp; Finds misplaced shipments and sends them home on vehicles already heading that way.</summary>
+<summary><b>Maarg</b> &nbsp;·&nbsp; <i>Logistics · AI</i> &nbsp;|&nbsp; Adaptive reverse logistics and recovery optimization using graph memory, piggy routing and recovery scoring.</summary>
 <br/>
 <p><b>Stack:</b> Python, FastAPI, scikit-learn, pandas, PostgreSQL, SQLite, Firebase, Leaflet</p>
 <p>
+<a href="https://maarg-umber.vercel.app/"><img src="./assets/ui/b-live.svg" height="44" alt="Live frontend" /></a>
 <a href="https://github.com/harshith-kumar4452/Maarg"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
 <a href="https://my-portifolio-six-tau.vercel.app/projects/maarg"><img src="./assets/ui/b-case.svg" height="44" alt="Case study" /></a>
 </p>
@@ -138,9 +139,9 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>Learning Hub</b> &nbsp;·&nbsp; <i>Education · AI</i> &nbsp;|&nbsp; Learning roadmaps, daily coding picks and an AI mock interviewer in one place.</summary>
+<summary><b>Learning Hub</b> &nbsp;·&nbsp; <i>Education · AI</i> &nbsp;|&nbsp; 40 roadmaps, 4,600+ topics, 718 interview questions, daily coding, AI mock interviews and Google Calendar sync.</summary>
 <br/>
-<p><b>Stack:</b> React, Express, Node.js, JavaScript, MongoDB, Gemini</p>
+<p><b>Stack:</b> React, Material UI, Vite, Express, Node.js, MongoDB, Gemini, Google Calendar API</p>
 <p>
 <a href="https://roadmaps-tracker.vercel.app/"><img src="./assets/ui/b-live.svg" height="44" alt="Live demo" /></a>
 <a href="https://github.com/harshith-kumar4452/roadmap-tracker"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
@@ -149,37 +150,44 @@ The portfolio has a 3D cube to play with, an AI voice intro, and **Mini Harshith
 </details>
 
 <details>
-<summary><b>Knowledge Assistant</b> &nbsp;·&nbsp; <i>RAG</i> &nbsp;|&nbsp; Answers questions from a company’s own documents and returns the passages it retrieved.</summary>
+<summary><b>Trevia</b> &nbsp;·&nbsp; <i>Travel · AI</i> &nbsp;|&nbsp; India travel companion for itinerary planning, budget tracking and local discovery.</summary>
 <br/>
-<p><b>Stack:</b> Python, LangChain, PyTorch</p>
+<p><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS</p>
 <p>
-<a href="https://github.com/harshith-kumar4452/Build-with-Rag"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
-<a href="https://my-portifolio-six-tau.vercel.app/projects/knowledge-assistant"><img src="./assets/ui/b-case.svg" height="44" alt="Case study" /></a>
+<a href="https://trevia-master.vercel.app/"><img src="./assets/ui/b-live.svg" height="44" alt="Live demo" /></a>
+<a href="https://github.com/harshith-kumar4452/trevia-master"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
 </p>
 </details>
 
 <details>
-<summary><b>Campus Pocket</b> &nbsp;·&nbsp; <i>Mobile</i> &nbsp;|&nbsp; An academic portal app for parents and students.</summary>
+<summary><b>Tadka</b> &nbsp;·&nbsp; <i>Java · Full stack</i> &nbsp;|&nbsp; Three-role food delivery demo with rider location tracking and polyglot persistence.</summary>
 <br/>
-<p><b>Stack:</b> React, TypeScript, Supabase</p>
+<p><b>Stack:</b> Java, Servlets, JSP, Hibernate, PostgreSQL, Redis, MongoDB, Elasticsearch, Cassandra, Docker</p>
 <p>
-<a href="https://github.com/harshith-kumar4452/CampusPocket"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
-<a href="https://my-portifolio-six-tau.vercel.app/projects/campus-pocket"><img src="./assets/ui/b-case.svg" height="44" alt="Case study" /></a>
+<a href="https://github.com/harshith-kumar4452/WT"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
 </p>
 </details>
 
 <details>
-<summary><b>Campus Vehicle</b> &nbsp;·&nbsp; <i>Full stack</i> &nbsp;|&nbsp; Staff review vehicle applications from students and faculty.</summary>
+<summary><b>Developer Toolkit</b> &nbsp;·&nbsp; <i>Developer tools</i> &nbsp;|&nbsp; An interactive ER diagram visualizer, reusable architecture patterns and templates.</summary>
 <br/>
-<p><b>Stack:</b> React, TypeScript, Supabase, Tailwind CSS</p>
+<p><b>Stack:</b> HTML, CSS, JavaScript, SVG</p>
 <p>
-<a href="https://github.com/harshith-kumar4452/Campus-Vehicle"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
-<a href="https://my-portifolio-six-tau.vercel.app/projects/campus-vehicle"><img src="./assets/ui/b-case.svg" height="44" alt="Case study" /></a>
+<a href="https://github.com/harshith-kumar4452/developerkit"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
+</p>
+</details>
+
+<details>
+<summary><b>Developer Resources</b> &nbsp;·&nbsp; <i>Education · Resources</i> &nbsp;|&nbsp; Study resources for SQL, DSA, database schemas, programming and web development.</summary>
+<br/>
+<p><b>Stack:</b> SQL, Markdown</p>
+<p>
+<a href="https://github.com/harshith-kumar4452/Resources"><img src="./assets/ui/b-code.svg" height="44" alt="Source code" /></a>
 </p>
 </details>
 
 <div align="center">
-<a href="https://my-portifolio-six-tau.vercel.app/projects"><img src="./assets/ui/b-allprojects.svg" height="44" alt="See all 8 projects" /></a>
+<a href="https://my-portifolio-six-tau.vercel.app/projects"><img src="./assets/ui/b-allprojects.svg" height="44" alt="See all projects" /></a>
 </div>
 
 ## <img src="./assets/section/achievements.svg" width="24" height="24" alt="" align="absmiddle"> Achievements
